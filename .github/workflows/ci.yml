@@ -13,7 +13,7 @@ jobs:
         with:
           python-version: "3.11"
           cache: pip
-      - run: sudo apt-get update && sudo apt-get install -y libgl1 libgomp1
+      - run: sudo apt-get update && sudo apt-get install -y libgl1 libegl1 libgomp1
       - run: pip install -r requirements-dev.txt
       - run: ruff check objmatch tests scripts
       - run: pytest -q
